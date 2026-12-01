@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        [type]{width: 80px;} 
+        <!-- 只要有type属性 宽度变为80px -->
+        [type ^= "te"]{width: 80px;}
+        .d:hover{background-color: aquamarine;}
+        <!-- 选中第一个字符 -->
+        #pp::first-letter{
+            font-size:50px;
+            font-family:"隶书";
+        }
+        <!-- 在p标记后面添加三个红色叹号 -->
+        p::after{content:"!!!";color="red"};
+        
+    </style>
+
+</head>
+<body>
+    <div class="d">
+        <span class="d">鼠标放上可以更换背景色.d:hover</span>
+        <span title="test">鼠标放上可以有提示title="test"</span>
+        <p id="pp">
+            第一个字会被修改成不同的样式 详情见style标记
+        </p>
+    </div>
+    <form action="#">
+        用户名:<input type="text"><br>
+        密码:<input type="password"><br>
+        <input type="submit">
+    </form>
+    
+</body>
+</html>
