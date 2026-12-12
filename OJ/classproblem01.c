@@ -2,7 +2,7 @@
 int main(){
     int n;
     scanf("%d",&n);
-    int i = 0, sum = 0;
+    int i = 0, max = 0;
     int a[n];
     for (i = 0;i < n;i++)
     {
@@ -10,11 +10,11 @@ int main(){
     }
     for(int i = 0;i < n;i++)
     {
-        if(a[i]>sum)
+        if(a[i]>max)
         {
-            sum = a[i];
+            max = a[i];
         }
     }
-    printf("%d",sum);
+    printf("%d",max);
     return 0;
 }
