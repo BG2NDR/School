@@ -1,0 +1,8 @@
+*.zip
+*.raw
+*.o
+*.out
+__pycache__/
+.venv/
+.env
+/week7/movies/movies.db
